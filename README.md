@@ -8,6 +8,7 @@
 | [0037-sudoku-solver](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/0037-sudoku-solver) |
 | [0064-minimum-path-sum](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/0078-subsets/) | Medium |
 | [0118-pascals-triangle](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0139-word-break](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/0139-word-break) |
@@ -272,6 +273,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/0037-sudoku-solver) |
+| [0078-subsets](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/0078-subsets/) | Medium |
 | [1160-letter-tile-possibilities](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/1160-letter-tile-possibilities) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
@@ -440,6 +442,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/0078-subsets/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ProgrammerVijender/Leetcode-DailyProblems/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
